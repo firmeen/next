@@ -16,7 +16,7 @@
 # next.js
 /.next/
 /out/
-
+tipx-next.zip
 # production
 /build
 
